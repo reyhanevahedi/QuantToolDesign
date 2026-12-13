@@ -9,7 +9,8 @@ The project includes data preprocessing, incremental data integration, backtesti
 
 The following figure is a static snapshot of an interactive visualization generated using the original, personally retrieved dataset.
 
-![Time-series ratio analysis with event markers](assets/RatioStillframe.jpg)
+![Time-series ratio analysis with event markers](assets/RatioStillFrame.jpg)
 
 *Note: This is a still frame based on the original dataset. The underlying framework can be adapted to work with other appropriate data sources and produce similar types of analytical visualizations.*
+
 
